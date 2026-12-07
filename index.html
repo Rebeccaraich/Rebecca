@@ -95,7 +95,7 @@
                 <p>Semester Projects</p>
               </div>
               <div class="stat-item">
-                <h3>1 / 4</h3>
+                <h3>2 / 4</h3>
                 <p>Completed</p>
               </div>
               <div class="stat-item">
@@ -127,7 +127,7 @@
           <div class="section-header">
             <div class="section-tag">Coursework Showcase</div>
             <h2>Semester <span class="gradient-text"><em>Projects</em></span></h2>
-            <p>A curated showcase of 4 class projects this semester. Project 1 is completed and displayed below; remaining slots are reserved for upcoming work.</p>
+            <p>A curated showcase of 4 class projects this semester. Projects 01–03 are displayed below, with Project 04 reserved for upcoming work.</p>
           </div>
 
           <div class="projects-grid">
@@ -311,33 +311,70 @@
               </div>
             </article>
 
-            <!-- Project 3: Blank / Placeholder -->
-            <article class="project-card project-card-placeholder" id="project-3">
+            <!-- Project 3: Video Sequence -->
+            <article class="project-card project-card-featured" id="project-3">
               <div class="project-badge-bar">
-                <span class="project-status-pill status-pending">
-                  <span class="status-dot"></span> Project 03 &bull; Coming Soon
+                <span class="project-status-pill status-done">
+                  <span class="status-dot"></span> Project 03 &bull; Completed
                 </span>
                 <span class="project-num">03 / 04</span>
               </div>
-              <div class="project-empty-canvas">
-                <div class="empty-icon-wrap">
-                  <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
-                    <rect x="3" y="3" width="18" height="18" rx="4" ry="4"></rect>
-                    <line x1="12" y1="8" x2="12" y2="16"></line>
-                    <line x1="8" y1="12" x2="16" y2="12"></line>
-                  </svg>
+
+              <!-- Video Player Section -->
+              <section class="video-container">
+                <div class="video-header-bar">
+                  <h2 class="video-heading">Video Sequence</h2>
+                  <span class="video-badge">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                    MP4 &bull; 1620&times;1080
+                  </span>
                 </div>
-                <h4>Project 03</h4>
-                <p>Blank slot &bull; In progress</p>
-              </div>
+
+                <video
+                  id="project-3-video"
+                  class="project-video"
+                  controls
+                  playsinline
+                  loop
+                  preload="metadata"
+                  aria-label="Project 3 Video: Sequence 01_1.mp4">
+                  <source src="Sequence%2001_1.mp4" type="video/mp4" />
+                  Your browser does not support embedded HTML5 video.
+                  <a href="Sequence%2001_1.mp4">Download Sequence 01_1.mp4</a>.
+                </video>
+              </section>
+
               <div class="project-body">
-                <h3 class="project-title text-muted">Project 03</h3>
-                <p class="project-summary text-muted">
-                  This project slot is reserved for the third semester assignment. Artwork, descriptions, and process documentation will be displayed here once finalized.
+                <h3 class="project-title">Sequence 01_1</h3>
+                <p class="project-summary">
+                  Time-based digital media video project exported from Adobe Premiere Pro (<em>Sequence 01_1.mp4</em>). Click play above to watch with audio or open the file directly in a new tab.
                 </p>
+
                 <div class="project-meta">
                   <div class="card-tags">
-                    <span class="tag-pill tag-placeholder">Pending Milestone</span>
+                    <span class="tag-pill">Video</span>
+                    <span class="tag-pill">Premiere Pro</span>
+                    <span class="tag-pill">Motion Media</span>
+                  </div>
+                  <div class="project-action-buttons">
+                    <a href="Sequence%2001_1.mp4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-view-btn" title="Open video in a new browser tab">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                      </svg>
+                      <span>Open Video</span>
+                    </a>
+                    <a href="Sequence%2001_1.mp4" download="Sequence 01_1.mp4" class="btn btn-primary project-view-btn" title="Download MP4 video">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                      </svg>
+                      <span>Download MP4</span>
+                    </a>
                   </div>
                 </div>
               </div>

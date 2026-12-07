@@ -622,9 +622,10 @@ h1 em, h2 em, h3 em {
 }
 
 /* --------------------------------------------------------------------------
-   3D Model Viewer Component (<model-viewer>)
+   3D Model Viewer & Video Player Components
    -------------------------------------------------------------------------- */
-.model-container {
+.model-container,
+.video-container {
   width: 100%;
   padding: 0;
   text-align: center;
@@ -637,12 +638,14 @@ h1 em, h2 em, h3 em {
   transition: var(--transition-smooth);
 }
 
-[data-theme="dark"] .model-container {
+[data-theme="dark"] .model-container,
+[data-theme="dark"] .video-container {
   background-color: #17171d;
   border-color: var(--border-glass);
 }
 
-.model-header-bar {
+.model-header-bar,
+.video-header-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -652,7 +655,8 @@ h1 em, h2 em, h3 em {
   font-size: 0.85rem;
 }
 
-.model-heading {
+.model-heading,
+.video-heading {
   font-family: var(--font-body);
   font-size: 0.85rem;
   font-weight: 600;
@@ -662,7 +666,8 @@ h1 em, h2 em, h3 em {
   margin: 0;
 }
 
-.model-badge-interactive {
+.model-badge-interactive,
+.video-badge {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -673,6 +678,14 @@ h1 em, h2 em, h3 em {
   padding: 0.22rem 0.65rem;
   border-radius: var(--radius-pill);
   border: 1px solid var(--border-glass);
+}
+
+.project-video {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  display: block;
+  background-color: #0e0e12;
+  object-fit: contain;
 }
 
 model-viewer {
