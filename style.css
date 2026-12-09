@@ -682,8 +682,9 @@ h1 em, h2 em, h3 em {
 
 .project-video {
   width: 100%;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 16 / 9;
   display: block;
+  border: none;
   background-color: #0e0e12;
   object-fit: contain;
 }

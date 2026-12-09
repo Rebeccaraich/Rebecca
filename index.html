@@ -39,10 +39,17 @@
         <div class="nav-actions">
           <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme">
             <span id="theme-icon">
+              <!-- Sun / Moon SVG rendered via script.js -->
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
                 <circle cx="12" cy="12" r="5"></circle>
                 <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
               </svg>
             </span>
           </button>
@@ -61,82 +68,275 @@
     </header>
 
     <main>
+      <!-- Hero Section -->
       <section class="hero-section" id="home">
         <div class="container hero-grid">
           <div class="hero-content">
             <div class="section-tag">Semester Portfolio &bull; Fall 2026</div>
-            <h1>Digital Media &amp; <span class="gradient-text"><em>Semester Projects</em></span></h1>
-            <p class="hero-description">Welcome to my coursework portfolio. Explore my 4 milestone projects developed throughout the semester, featuring digital collage, visual concept art, and creative media experiments.</p>
+            <h1>
+              Digital Media &amp; <span class="gradient-text"><em>Semester Projects</em></span>
+            </h1>
+            <p class="hero-description">
+              Welcome to my coursework portfolio. Explore my 4 milestone projects developed throughout the semester, featuring digital collage, visual concept art, and creative media experimentation.
+            </p>
             <div class="hero-buttons">
-              <a href="#projects" class="btn btn-primary"><span>Explore Projects</span></a>
+              <a href="#projects" class="btn btn-primary">
+                <span>Explore Projects</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
               <a href="#about" class="btn btn-secondary">About Me</a>
             </div>
+
             <div class="hero-stats">
-              <div class="stat-item"><h3>4</h3><p>Semester Projects</p></div>
-              <div class="stat-item"><h3>2 / 4</h3><p>Completed</p></div>
-              <div class="stat-item"><h3>Fall &rsquo;26</h3><p>Current Term</p></div>
+              <div class="stat-item">
+                <h3>4</h3>
+                <p>Semester Projects</p>
+              </div>
+              <div class="stat-item">
+                <h3>2 / 4</h3>
+                <p>Completed</p>
+              </div>
+              <div class="stat-item">
+                <h3>Fall &rsquo;26</h3>
+                <p>Current Term</p>
+              </div>
             </div>
           </div>
+
+          <!-- Hero Image Showcase -->
           <div class="hero-showcase">
             <div class="hero-card-glow"></div>
             <div class="hero-card-frame">
-              <a href="#projects" class="hero-card-image-wrap" title="Jump to Project 1" style="display: block; text-decoration: none;"><img src="images/raichfinal1.png" alt="Featured Project: Uncanny Valley / Alice" style="width: 100%; height: 100%; object-fit: cover;" /></a>
-              <div class="hero-card-caption"><div class="hero-caption-title">Project 01: Uncanny Valley / Alice</div><div class="hero-caption-tag">Artwork &bull; PDF Booklet</div></div>
+              <a href="#projects" class="hero-card-image-wrap" title="Jump to Project 1: Uncanny Valley / Alice" style="display: block; text-decoration: none;">
+                <img src="images/raichfinal1.png" alt="Featured Project: Uncanny Valley / Alice" style="width: 100%; height: 100%; object-fit: cover;" />
+              </a>
+              <div class="hero-card-caption">
+                <div class="hero-caption-title">Project 01: Uncanny Valley / Alice</div>
+                <div class="hero-caption-tag">Artwork &bull; PDF Booklet</div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
+      <!-- Semester Projects Section -->
       <section class="projects-section" id="projects">
         <div class="container">
           <div class="section-header">
             <div class="section-tag">Coursework Showcase</div>
             <h2>Semester <span class="gradient-text"><em>Projects</em></span></h2>
-            <p>A curated showcase of 4 class projects this semester.</p>
+            <p>A curated showcase of 4 class projects this semester. Projects 01–03 are displayed below, with Project 04 reserved for upcoming work.</p>
           </div>
 
           <div class="projects-grid">
-            <!-- Project 1 -->
+            <!-- Project 1: Uncanny Valley / Alice (Completed) -->
             <article class="project-card project-card-featured" id="project-1-card">
-              <div class="project-badge-bar"><span class="project-status-pill status-done"><span class="status-dot"></span> Project 01 &bull; Completed</span><span class="project-num">01 / 04</span></div>
-              <div class="project-img-box"><img src="images/raichfinal1.png" alt="Project 1 final artwork" class="project-img" /></div>
+              <div class="project-badge-bar">
+                <span class="project-status-pill status-done">
+                  <span class="status-dot"></span> Project 01 &bull; Completed
+                </span>
+                <span class="project-num">01 / 04</span>
+              </div>
+              <div class="project-img-box" id="project-1-preview" role="button" tabindex="0" title="Click to enlarge artwork image">
+                <img src="images/raichfinal1.png" alt="Project 1: Uncanny Valley / Alice - Final Artwork" class="project-img" />
+                <div class="project-image-overlay">
+                  <span class="overlay-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                    Enlarge Artwork
+                  </span>
+                </div>
+              </div>
               <div class="project-body">
                 <h3 class="project-title">Uncanny Valley / Alice</h3>
-                <p class="project-summary">Surreal digital collage and packaging concept.</p>
-                <div class="project-meta"><div class="card-tags"><span class="tag-pill">Digital Collage</span><span class="tag-pill">Photoshop &amp; InDesign</span></div></div>
+                <p class="project-summary">
+                  Coursework submission exploring surrealism and the uncanny valley through an imaginative reimagining of <em>Alice in Wonderland</em>. Features a modern packaging concept for <em>&ldquo;Alice: Nootropic Chocolate&rdquo;</em> set against a glowing neon <em>&ldquo;love is the drug&rdquo;</em> backdrop, combining character photo manipulations of the Cheshire Cat kitten, White Rabbit, caterpillar on mushrooms, and vintage typography.
+                </p>
+
+                <!-- Project PDF Presentation Document Callout -->
+                <div class="project-doc-callout">
+                  <div class="doc-header-row">
+                    <div class="doc-icon-wrap">
+                      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                      </svg>
+                    </div>
+                    <div class="doc-info-text">
+                      <div class="doc-badge-row">
+                        <span class="doc-title">Project Presentation Booklet</span>
+                        <span class="doc-tag">4-Page PDF</span>
+                      </div>
+                      <p class="doc-desc">Concept proposal, reference moodboards, iterative drafts &amp; final design.</p>
+                    </div>
+                  </div>
+                  <div class="doc-actions">
+                    <button type="button" class="btn btn-secondary doc-btn" id="btn-preview-pdf" title="View PDF directly in website">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                      </svg>
+                      <span>Preview PDF</span>
+                    </button>
+                    <a href="images/indesignalicefinal.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary doc-btn" title="Open PDF in new tab">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                      </svg>
+                      <span>Open Tab</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="project-meta">
+                  <div class="card-tags">
+                    <span class="tag-pill">Digital Collage</span>
+                    <span class="tag-pill">Photoshop &amp; InDesign</span>
+                    <span class="tag-pill">Packaging Concept</span>
+                    <span class="tag-pill">Surrealism</span>
+                  </div>
+                  <div class="project-action-buttons">
+                    <button type="button" class="btn btn-secondary project-view-btn" id="btn-expand-1">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                      </svg>
+                      <span>Enlarge Artwork</span>
+                    </button>
+                    <button type="button" class="btn btn-primary project-view-btn" id="btn-pdf-hero">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                      </svg>
+                      <span>View Project PDF</span>
+                    </button>
+                  </div>
+                </div>
               </div>
             </article>
 
-            <!-- Project 2 -->
+            <!-- Project 2: Quasi-Object (3D Model Viewer) -->
             <article class="project-card project-card-featured" id="project-2">
-              <div class="project-badge-bar"><span class="project-status-pill status-in-progress"><span class="status-dot"></span> Project 02 &bull; In Progress</span><span class="project-num">02 / 04</span></div>
+              <div class="project-badge-bar">
+                <span class="project-status-pill status-in-progress">
+                  <span class="status-dot"></span> Project 02 &bull; In Progress
+                </span>
+                <span class="project-num">02 / 04</span>
+              </div>
+
+              <!-- 3D Model Viewer Section -->
               <section class="model-container">
-                <div class="model-header-bar"><h2 class="model-heading">3D Artifact Study</h2><span class="model-badge-interactive">Interactive 3D / AR</span></div>
-                <model-viewer id="project-2-viewer" src="models/cubeuv demo.glb" poster="images/cubedemoskins-poster.png" alt="A 3D model of a creative artifact" shadow-intensity="1" camera-controls auto-rotate ar touch-action="pan-y"></model-viewer>
+                <div class="model-header-bar">
+                  <h2 class="model-heading">3D Artifact Study</h2>
+                  <span class="model-badge-interactive">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                      <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                      <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                    Interactive 3D / AR
+                  </span>
+                </div>
+
+                <model-viewer 
+                  id="project-2-viewer"
+                  src="models/cubeuv demo.glb" 
+                  poster="images/cubedemoskins-poster.png" 
+                  alt="A 3D model of a creative artifact - Project 2 Quasi-Object" 
+                  shadow-intensity="1" 
+                  camera-controls 
+                  auto-rotate 
+                  ar
+                  touch-action="pan-y">
+                </model-viewer>
+
+                <div class="model-interaction-hint">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.85.83 6.72 2.24"></path>
+                    <polyline points="21 3 21 8 16 8"></polyline>
+                  </svg>
+                  <span>Drag to rotate &bull; Scroll to zoom &bull; AR on mobile</span>
+                </div>
               </section>
-              <div class="project-body"><h3 class="project-title">Quasi-Object</h3><p class="project-summary">Three-dimensional form, UV unwrapping, and spatial perception.</p></div>
+
+              <div class="project-body">
+                <div class="project-title-row">
+                  <h3 class="project-title">Quasi-Object</h3>
+                  <span class="project-due-tag">Due Wed Nov 11, 2026 &bull; 11:59pm</span>
+                </div>
+                <p class="project-summary">
+                  Coursework project exploring three-dimensional form, UV unwrapping, and spatial perception for the <em>Quasi-Object</em> study. Real-time WebGL interactive 3D placeholder featuring multi-surface textural mapping (skins, foliage, sky, and typography) with Augmented Reality (AR) viewing support.
+                </p>
+
+                <div class="project-meta">
+                  <div class="card-tags">
+                    <span class="tag-pill">3D Model</span>
+                    <span class="tag-pill">Quasi-Object</span>
+                    <span class="tag-pill">Blender &amp; GLTF</span>
+                    <span class="tag-pill">&lt;model-viewer&gt;</span>
+                    <span class="tag-pill">WebGL / AR</span>
+                  </div>
+                  <div class="project-action-buttons">
+                    <button type="button" class="btn btn-secondary project-view-btn" id="btn-reset-camera-2" title="Reset 3D camera to initial angle">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                        <polyline points="3 3 3 8 8 8"></polyline>
+                      </svg>
+                      <span>Reset Camera</span>
+                    </button>
+                    <button type="button" class="btn btn-secondary project-view-btn" id="btn-toggle-rotate-2" title="Toggle 3D auto rotation">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="10" y1="15" x2="10" y2="9"></line>
+                        <line x1="14" y1="15" x2="14" y2="9"></line>
+                      </svg>
+                      <span id="rotate-label-2">Pause Spin</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
             </article>
 
-            <!-- Project 3: YouTube embed and existing MP4 -->
+            <!-- Project 3: Video Sequence -->
             <article class="project-card project-card-featured" id="project-3">
               <div class="project-badge-bar">
-                <span class="project-status-pill status-done"><span class="status-dot"></span> Project 03 &bull; Completed</span>
+                <span class="project-status-pill status-done">
+                  <span class="status-dot"></span> Project 03 &bull; Completed
+                </span>
                 <span class="project-num">03 / 04</span>
               </div>
 
+              <!-- Video Player Section -->
               <section class="video-container">
                 <div class="video-header-bar">
-                  <h2 class="video-heading">YouTube Video</h2>
+                  <h2 class="video-heading">Video Sequence</h2>
                   <span class="video-badge">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                    YouTube
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                    YouTube &bull; Chemtrails
                   </span>
                 </div>
 
                 <iframe
+                  id="project-3-video"
                   class="project-video"
-                  src="https://www.youtube-nocookie.com/embed/S6DaXOe9T2Q"
-                  title="Project 3 YouTube video"
+                  src="https://www.youtube.com/embed/S6DaXOe9T2Q"
+                  title="Chemtrails - Project 3 YouTube Video"
                   loading="lazy"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   referrerpolicy="strict-origin-when-cross-origin"
@@ -145,38 +345,269 @@
               </section>
 
               <div class="project-body">
-                <h3 class="project-title">Project 3 &bull; Video Sequence</h3>
-                <p class="project-summary">Time-based digital media video project. Watch the embedded YouTube video above.</p>
+                <h3 class="project-title">Chemtrails Final &bull; Sequence 01_1</h3>
+                <p class="project-summary">
+                  Time-based digital media video project edited in Adobe Premiere Pro (<em>chemtrailsfinal.prproj</em>) and published on YouTube as <em>Chemtrails</em>. Watch the embedded video above, open it on YouTube, or download the source Premiere Pro project and MP4 below.
+                </p>
 
+                <!-- Premiere Pro Source Project Callout -->
                 <div class="project-doc-callout">
-                  <div class="doc-header-row"><div class="doc-info-text"><div class="doc-badge-row"><span class="doc-title">Original MP4</span><span class="doc-tag">MP4</span></div></div></div>
+                  <div class="doc-header-row">
+                    <div class="doc-icon-wrap">
+                      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                        <rect x="2" y="3" width="20" height="18" rx="3"></rect>
+                        <path d="M7 15V9h2.2a2 2 0 0 1 0 4H7"></path>
+                        <path d="M14 15v-4"></path>
+                        <path d="M14 12.2a2 2 0 0 1 3-1.2"></path>
+                      </svg>
+                    </div>
+                    <div class="doc-info-text">
+                      <div class="doc-badge-row">
+                        <span class="doc-title">Premiere Pro Project</span>
+                        <span class="doc-tag">.PRPROJ</span>
+                      </div>
+                      <p class="doc-desc">Source editing timeline: <em>chemtrailsfinal.prproj</em></p>
+                    </div>
+                  </div>
                   <div class="doc-actions">
-                    <a href="Sequence%2001_1.mp4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary doc-btn">Open MP4</a>
-                    <a href="Sequence%2001_1.mp4" download="Sequence 01_1.mp4" class="btn btn-primary doc-btn">Download MP4</a>
+                    <a href="chemtrailsfinal.prproj" download="chemtrailsfinal.prproj" class="btn btn-primary doc-btn" title="Download Premiere Pro project file">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                      </svg>
+                      <span>Download .prproj</span>
+                    </a>
                   </div>
                 </div>
 
                 <div class="project-meta">
-                  <div class="card-tags"><span class="tag-pill">Video</span><span class="tag-pill">YouTube</span><span class="tag-pill">Premiere Pro</span></div>
+                  <div class="card-tags">
+                    <span class="tag-pill">Video</span>
+                    <span class="tag-pill">YouTube</span>
+                    <span class="tag-pill">Premiere Pro</span>
+                    <span class="tag-pill">Motion Media</span>
+                  </div>
+                  <div class="project-action-buttons">
+                    <a href="https://www.youtube.com/watch?v=S6DaXOe9T2Q" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-view-btn" title="Watch video on YouTube">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                      </svg>
+                      <span>Watch on YouTube</span>
+                    </a>
+                    <a href="Sequence%2001_1.mp4" download="Sequence 01_1.mp4" class="btn btn-primary project-view-btn" title="Download MP4 video">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                      </svg>
+                      <span>Download MP4</span>
+                    </a>
+                  </div>
                 </div>
               </div>
             </article>
 
-            <!-- Project 4 -->
+            <!-- Project 4: Blank / Placeholder -->
             <article class="project-card project-card-placeholder" id="project-4">
-              <div class="project-badge-bar"><span class="project-status-pill status-pending"><span class="status-dot"></span> Project 04 &bull; Coming Soon</span><span class="project-num">04 / 04</span></div>
-              <div class="project-empty-canvas"><h4>Project 04</h4><p>Blank slot &bull; In progress</p></div>
-              <div class="project-body"><h3 class="project-title text-muted">Project 04</h3><p class="project-summary text-muted">Reserved for the final semester capstone assignment.</p></div>
+              <div class="project-badge-bar">
+                <span class="project-status-pill status-pending">
+                  <span class="status-dot"></span> Project 04 &bull; Coming Soon
+                </span>
+                <span class="project-num">04 / 04</span>
+              </div>
+              <div class="project-empty-canvas">
+                <div class="empty-icon-wrap">
+                  <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <rect x="3" y="3" width="18" height="18" rx="4" ry="4"></rect>
+                    <line x1="12" y1="8" x2="12" y2="16"></line>
+                    <line x1="8" y1="12" x2="16" y2="12"></line>
+                  </svg>
+                </div>
+                <h4>Project 04</h4>
+                <p>Blank slot &bull; In progress</p>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title text-muted">Project 04</h3>
+                <p class="project-summary text-muted">
+                  This project slot is reserved for the final semester capstone assignment. Artwork, descriptions, and process documentation will be displayed here once finalized.
+                </p>
+                <div class="project-meta">
+                  <div class="card-tags">
+                    <span class="tag-pill tag-placeholder">Pending Milestone</span>
+                  </div>
+                </div>
+              </div>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="about-section" id="about"><div class="container"><h2>About <span class="gradient-text"><em>Me</em></span></h2><p>Coursework portfolio by Rebecca Raich.</p></div></section>
-      <section class="contact-section" id="contact"><div class="container"><h2>Let's Connect</h2><a href="https://github.com/rebeccaraich" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Profile</a></div></section>
+      <!-- About Section -->
+      <section class="about-section" id="about">
+        <div class="container about-grid">
+          <div class="about-text">
+            <div class="section-tag">About Me</div>
+            <h2>Fusing Curiosity with <span class="gradient-text"><em>Creative Vision</em></span></h2>
+            <p>
+              I am passionate about breaking down complex technical subjects into engaging, visually captivating learning experiences. Whether developing digital media experiments or designing sleek user interfaces, I love crafting solutions that are both technically rigorous and aesthetic.
+            </p>
+            <p>
+              Through workshops and interactive projects, I empower creators and learners to understand modern creative tools and incorporate them seamlessly into their work.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <h4>Hands-on Workshops</h4>
+                <p>Interactive sessions tailored for beginners and enthusiasts.</p>
+              </div>
+              <div class="highlight-box">
+                <h4>Visual Craft</h4>
+                <p>Refined typography, delicate tactile textures, and quiet minimal aesthetics.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Ambient Mood Switch Card -->
+          <div class="interactive-feature">
+            <div class="section-tag">Interactive Feature</div>
+            <h3 style="margin-bottom: 0.75rem;">Ambient Mood Switch</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+              Click the delicate orb below to toggle between ethereal morning white and serene twilight pearl.
+            </p>
+
+            <div class="interactive-preview" id="lightswitch-demo" title="Click to switch theme ambience!">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                <circle cx="12" cy="12" r="5"/>
+              </svg>
+            </div>
+
+            <p style="font-size: 0.85rem; color: var(--text-dim);">
+              Tip: Your theme preference is automatically remembered for future visits!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / CTA Section -->
+      <section class="contact-section" id="contact">
+        <div class="container">
+          <div class="contact-card">
+            <h2>Let's Build Something <span class="gradient-text"><em>Extraordinary</em></span></h2>
+            <p>
+              Have a question about upcoming workshops, want to collaborate on a machine learning project, or just want to say hi? I'd love to connect!
+            </p>
+            <div class="contact-links">
+              <a href="https://github.com/rebeccaraich" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+                <span>GitHub Profile</span>
+              </a>
+              <a href="mailto:rebeccaraich@example.com" class="btn btn-secondary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <span>Send an Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="site-footer"><div class="container footer-content"><p>&copy; 2026 Rebecca Raich.</p><div class="footer-links"><a href="#home">Back to Top ↑</a></div></div></footer>
+    <!-- Project 1 Lightbox Modal (Artwork Image) -->
+    <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="lightbox-overlay" id="lightbox-overlay"></div>
+      <div class="lightbox-dialog">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close image preview">&times;</button>
+        <div class="lightbox-image-wrap">
+          <img src="images/raichfinal1.png" alt="Project 1: Uncanny Valley / Alice - High Resolution Artwork" id="lightbox-img" />
+        </div>
+        <div class="lightbox-footer">
+          <div class="lightbox-caption">
+            <h3 id="modal-title">Project 01 &bull; Uncanny Valley / Alice</h3>
+            <p>Digital Collage &amp; Packaging Concept &mdash; <em>Alice: Nootropic Chocolate</em></p>
+          </div>
+          <div class="lightbox-actions">
+            <button type="button" class="btn btn-secondary" id="modal-open-pdf-btn" style="padding: 0.55rem 1.15rem; font-size: 0.85rem;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View Project PDF</span>
+            </button>
+            <a href="images/raichfinal1.png" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.55rem 1.15rem; font-size: 0.85rem;">
+              <span>Open Original Image</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 1 PDF Viewer Modal -->
+    <div class="lightbox-modal pdf-modal" id="pdf-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title">
+      <div class="lightbox-overlay" id="pdf-overlay"></div>
+      <div class="lightbox-dialog pdf-dialog">
+        <div class="pdf-modal-header">
+          <div class="pdf-header-title-wrap">
+            <h3 id="pdf-modal-title">Project 01 &bull; Proposal &amp; Process Presentation</h3>
+            <p>indesignalicefinal.pdf &bull; InDesign Multi-Page Presentation Booklet (4 Pages)</p>
+          </div>
+          <div class="pdf-header-actions">
+            <a href="images/indesignalicefinal.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary pdf-ctrl-btn" title="Open PDF in a new browser tab">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              <span>Open in New Tab</span>
+            </a>
+            <a href="images/indesignalicefinal.pdf" download="indesignalicefinal.pdf" class="btn btn-primary pdf-ctrl-btn" title="Download PDF file">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download</span>
+            </a>
+          </div>
+          <button class="lightbox-close pdf-modal-close" id="pdf-close" aria-label="Close PDF viewer">&times;</button>
+        </div>
+        <div class="pdf-viewer-wrap">
+          <iframe src="images/indesignalicefinal.pdf" class="pdf-iframe" title="InDesign Alice Final Presentation PDF"></iframe>
+        </div>
+        <div class="pdf-modal-footer">
+          <p class="pdf-notice">
+            Viewing 4 pages: Conceptual Framework &bull; Visual References &bull; Draft Iterations &bull; Final Artwork. If the PDF preview does not display inside your browser, <a href="images/indesignalicefinal.pdf" target="_blank" rel="noopener noreferrer">click here to open the PDF directly</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; 2026 Rebecca Raich. Minimal portfolio with delicate feathers and sparkle accents.</p>
+        <div class="footer-links">
+          <a href="#home">Back to Top ↑</a>
+          <a href="https://github.com/rebeccaraich/Rebecca" target="_blank" rel="noopener noreferrer">Repository</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
     <script defer src="script.js"></script>
   </body>
 </html>
